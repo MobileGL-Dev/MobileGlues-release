@@ -10,7 +10,7 @@
 >
 > 最新版本：
 >
-> **2.0.0**
+> **2.0.1**
 >
 > 請查看 [Release](https://github.com/MobileGL-Dev/MobileGlues-release/releases)
 
@@ -50,7 +50,7 @@
 
    ```glsl
    #define MG_MOBILEGLUES                   // 表示處於 MobileGlues 環境
-   #define MG_MOBILEGLUES_VERSION 2000      // 版本號（例如 2000 = V2.0.0）
+   #define MG_MOBILEGLUES_VERSION 2010      // 版本號（例如 2010 = V2.0.1）
    ```
 
    可利用這些巨集編寫平台相關的邏輯：

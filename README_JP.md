@@ -10,7 +10,7 @@
 >
 > 最新バージョン:
 >
-> **2.0.0**
+> **2.0.1**
 >
 > [リリース](https://github.com/MobileGL-Dev/MobileGlues-release/releases)を参照してください。
 
@@ -50,7 +50,7 @@
 
    ```glsl
    #define MG_MOBILEGLUES                   // MobileGlues 環境であることを示す
-   #define MG_MOBILEGLUES_VERSION 2000      // バージョン番号（例：2000 = V2.0.0）
+   #define MG_MOBILEGLUES_VERSION 2010      // バージョン番号（例：2010 = V2.0.1）
    ```
 
    これらのマクロを使って、プラットフォーム固有の処理を書けます：
