@@ -12,7 +12,7 @@
 >
 > The latest version:
 >
-> **2.0.0**
+> **2.0.1**
 >
 > See [Releases](https://github.com/MobileGL-Dev/MobileGlues-release/releases)
 
@@ -52,7 +52,7 @@
 
    ```glsl
    #define MG_MOBILEGLUES                   // Indicates MobileGlues environment
-   #define MG_MOBILEGLUES_VERSION 2000      // Version number (e.g. 2000 = V2.0.0)
+   #define MG_MOBILEGLUES_VERSION 2010      // Version number (e.g. 2010 = V2.0.1)
    ```
 
    Use these macros for platform-specific logic:
