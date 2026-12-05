@@ -10,7 +10,7 @@
 >
 > 最新バージョン:
 >
-> **2.0.1**
+> **2.0.1.1**
 >
 > [リリース](https://github.com/MobileGL-Dev/MobileGlues-release/releases)を参照してください。
 

@@ -10,7 +10,7 @@
 >
 > 最新版本：
 >
-> **2.0.1**
+> **2.0.1.1**
 >
 > 請查看 [Release](https://github.com/MobileGL-Dev/MobileGlues-release/releases)
 
